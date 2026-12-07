@@ -228,6 +228,7 @@ I am continuously expanding this repository as I move from fundamentals toward h
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/xernix-2007/My_Leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/xernix-2007/My_Leetcode/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/xernix-2007/My_Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/xernix-2007/My_Leetcode/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/xernix-2007/My_Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -299,4 +300,12 @@ I am continuously expanding this repository as I move from fundamentals toward h
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/xernix-2007/My_Leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/xernix-2007/My_Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/xernix-2007/My_Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
