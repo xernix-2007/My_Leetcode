@@ -142,6 +142,7 @@ I am continuously expanding this repository as I move from fundamentals toward h
 | [0796-rotate-string](https://github.com/xernix-2007/My_Leetcode/tree/master/0796-rotate-string) |
 | [1980-find-unique-binary-string](https://github.com/xernix-2007/My_Leetcode/tree/master/1980-find-unique-binary-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/xernix-2007/My_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/xernix-2007/My_Leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -233,6 +234,7 @@ I am continuously expanding this repository as I move from fundamentals toward h
 | [0342-power-of-four](https://github.com/xernix-2007/My_Leetcode/tree/master/0342-power-of-four) |
 | [0628-maximum-product-of-three-numbers](https://github.com/xernix-2007/My_Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xernix-2007/My_Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/xernix-2007/My_Leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -251,6 +253,7 @@ I am continuously expanding this repository as I move from fundamentals toward h
 |  |
 | ------- |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/xernix-2007/My_Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/xernix-2007/My_Leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
