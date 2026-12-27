@@ -292,6 +292,7 @@ I am continuously expanding this repository as I move from fundamentals toward h
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/xernix-2007/My_Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/xernix-2007/My_Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Brainteaser
 |  |
 | ------- |
